@@ -10,7 +10,7 @@ public class ButtonBehaviour : MonoBehaviour
     public TextMeshProUGUI cardTitle;
     public Button DrawButton;
 
-    private string[] cards =
+    public string[] cards =
     {
         "Ace of Swords", "Two of Swords", "Three of Swords", "Four of Swords", "Five of Swords", "Six of Swords", "Seven of Swords", "Eight of Swords", "Nine of Swords", "Ten of Swords", "Page of Swords", "Knight of Swords", "Queen of Swords", "King of Swords",
         "Ace of Cups", "Two of Cups", "Three of Cups", "Four of Cups", "Five of Cups", "Six of Cups", "Seven of Cups", "Eight of Cups", "Nine of Cups", "Ten of Cups", "Page of Cups", "Knight of Cups", "Queen of Cups","King of Cups",
