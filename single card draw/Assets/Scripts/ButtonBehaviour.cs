@@ -7,10 +7,10 @@ using TMPro;
 public class ButtonBehaviour : MonoBehaviour
 {
 
-    public TextMeshProUGUI cardTitle;
+    public TextMeshProUGUI cardTitleDisplay;
     public Button DrawButton;
 
-    private string[] cards =
+    public string[] cardTitle =
     {
         "Ace of Swords", "Two of Swords", "Three of Swords", "Four of Swords", "Five of Swords", "Six of Swords", "Seven of Swords", "Eight of Swords", "Nine of Swords", "Ten of Swords", "Page of Swords", "Knight of Swords", "Queen of Swords", "King of Swords",
         "Ace of Cups", "Two of Cups", "Three of Cups", "Four of Cups", "Five of Cups", "Six of Cups", "Seven of Cups", "Eight of Cups", "Nine of Cups", "Ten of Cups", "Page of Cups", "Knight of Cups", "Queen of Cups","King of Cups",
@@ -22,32 +22,23 @@ public class ButtonBehaviour : MonoBehaviour
     private void Start()
     {
         DrawButton.onClick.AddListener(DrawOneCard);
-        //DrawButton.onClick.AddListener(ResetDrawButton);
 
     }
-
-    //public IEnumerator WaitForButtonReset()
-    //{
-    //    yield return new WaitForSeconds(3.0f);
-    //    ResetDrawButton();
-    //}
-    //private void OnDestroy()
-    //{
-    //    DrawButton.onClick.RemoveListener(DrawOneCard);
-    //}
 
     public void DrawOneCard()
     {
         Debug.Log(message: "Draw One Card");
-        int index = Random.Range(0, cards.Length);
-        cardTitle.text = cards[index];
-    }
+        int index = Random.Range(0, cardTitle.Length);
+        cardTitleDisplay.text = cardTitle[index];
 
-    //public void ResetDrawButton()
-    //{
-    //    WaitForButtonReset();
-    //    DrawButton.onClick.RemoveAllListeners();
-    //    Debug.Log(message: "Button Reset");
-    //}
+        //choose a Vector3 from cardVector list
+
+        //assign cardTitleDisplay.text to cardTitle[cardVector.x]
+
+        //assign cardDescDisplay.text to cardDesc[cardVector.y]
+
+        //assign cardImageDisplay to cardImage[cardVector.z]
+
+    }
 
 }
