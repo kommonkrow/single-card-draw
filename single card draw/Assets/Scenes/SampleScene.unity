@@ -996,8 +996,8 @@ MonoBehaviour:
   m_MovementType: 1
   m_Elasticity: 0.1
   m_Inertia: 1
-  m_DecelerationRate: 0.135
-  m_ScrollSensitivity: 1
+  m_DecelerationRate: 0.27
+  m_ScrollSensitivity: 6
   m_Viewport: {fileID: 609190978}
   m_HorizontalScrollbar: {fileID: 0}
   m_VerticalScrollbar: {fileID: 697878292}
@@ -1610,6 +1610,48 @@ MonoBehaviour:
   - Knight of Swords
   - Queen of Swords
   - King of Swords
+  - Ace of Cups
+  - Two of Cups
+  - Three of Cups
+  - Four of Cups
+  - Five of Cups
+  - Six of Cups
+  - Seven of Cups
+  - Eight of Cups
+  - Nine of Cups
+  - Ten of Cups
+  - Page of Cups
+  - Knight of Cups
+  - Queen of Cups
+  - King of Cups
+  - Ace of Pentacles
+  - Two of Pentacles
+  - Three of Pentacles
+  - Four of Pentacles
+  - Five of Pentacles
+  - Six of Pentacles
+  - Seven of Pentacles
+  - Eight of Pentacles
+  - Nine of Pentacles
+  - Ten of Pentacles
+  - Page of Pentacles
+  - Knight of Pentacles
+  - Queen of Pentacles
+  - King of Pentacles
+  - Ace of Wands
+  - Two of Wands
+  - Three of Wands
+  - Four of Wands
+  - Five of Wands
+  - Six of Wands
+  - Seven of Wands
+  - Eight of Wands
+  - Nine of Wands
+  - Ten of Wands
+  - Page of Wands
+  - Knight of Wands
+  - Queen of Wands
+  - King of Wands
   cardImage:
   - {fileID: 21300000, guid: a1a6a57412ae1c74cb7d17e9e9c8ad9c, type: 3}
   - {fileID: 21300000, guid: dbbdae31969e00b4baea33464d761558, type: 3}
@@ -1625,6 +1667,48 @@ MonoBehaviour:
   - {fileID: 21300000, guid: a521b3afeb361474f958b2dca409d813, type: 3}
   - {fileID: 21300000, guid: 342d23171c7a01e4f91143b177640e2a, type: 3}
   - {fileID: 21300000, guid: 20163ced156dff740a3021bf37be4b9f, type: 3}
+  - {fileID: 21300000, guid: ed02f2a213c145b4b8fed14d73120dba, type: 3}
+  - {fileID: 21300000, guid: cd5165af33d0fe14a9b621a9778748cc, type: 3}
+  - {fileID: 21300000, guid: bb3a74cc0c611da44abbf538279077d9, type: 3}
+  - {fileID: 21300000, guid: 32faa249123e0de49ac170de1d4eb58f, type: 3}
+  - {fileID: 21300000, guid: 761fd4a3350bf8b458882e8afd8eede6, type: 3}
+  - {fileID: 21300000, guid: 7fa8b34cc270f8f41b7bca09537363f2, type: 3}
+  - {fileID: 21300000, guid: 7c4913d09c0ab7343b13a7f2cc76fec4, type: 3}
+  - {fileID: 21300000, guid: 4cbab645ac7265c449e092919b9822ba, type: 3}
+  - {fileID: 21300000, guid: 520f687acaa5e6a4383c3424df0bec31, type: 3}
+  - {fileID: 21300000, guid: 56ae60368a854314ea19001389c94f16, type: 3}
+  - {fileID: 21300000, guid: 39f5a20c57e9d2945ae23d730dc6645c, type: 3}
+  - {fileID: 21300000, guid: 09498f701e3fee94980f3abdc6891c3c, type: 3}
+  - {fileID: 21300000, guid: 6211b8666d240e6478ea9e9d3d3f04f9, type: 3}
+  - {fileID: 21300000, guid: 7b809ff75fbd4b84dbaea45b343f41b8, type: 3}
+  - {fileID: 21300000, guid: b8c5b41840704d842a0d53170eb65ad2, type: 3}
+  - {fileID: 21300000, guid: 8a27274412cd0b246bd2405d4ae73823, type: 3}
+  - {fileID: 21300000, guid: a1bb8cad8aab37c4a9bf9539e6784444, type: 3}
+  - {fileID: 21300000, guid: 56f86e30bd8a0c74ea5e4ede17402ac2, type: 3}
+  - {fileID: 21300000, guid: f78e98ad1cc335f40a9522f915dc4f63, type: 3}
+  - {fileID: 21300000, guid: 6b0fa23f763a3ef4a949fa7f6aa43a07, type: 3}
+  - {fileID: 21300000, guid: f33818f61e31b304db097162b9c71dd9, type: 3}
+  - {fileID: 21300000, guid: de76cf12f9ce6054090a35e850bcb256, type: 3}
+  - {fileID: 21300000, guid: d89a0a485b076b74591f630d3b745198, type: 3}
+  - {fileID: 21300000, guid: 376798b44fca0d640908f4b8ab66232f, type: 3}
+  - {fileID: 21300000, guid: 4e80dbc26f4c66543bdd799fdd74cf90, type: 3}
+  - {fileID: 21300000, guid: 2791bca40c24cf14ba21a18010236aa7, type: 3}
+  - {fileID: 21300000, guid: c8ddbb0252278d94b946b1904fb3c3d0, type: 3}
+  - {fileID: 21300000, guid: 88882a63c670cec48ad1ddf84f6ae307, type: 3}
+  - {fileID: 21300000, guid: 4358bc713ee63ac47b07a19cfd73ce0b, type: 3}
+  - {fileID: 21300000, guid: 4e32894ab7291d14b86a3abc1bbd5eb3, type: 3}
+  - {fileID: 21300000, guid: f797e36ffffda6949b6c1884126bc6c6, type: 3}
+  - {fileID: 21300000, guid: 2d9110ad19f15244d9b75148e3b389aa, type: 3}
+  - {fileID: 21300000, guid: c18dfec2f1f92dc40a5faca4cd536842, type: 3}
+  - {fileID: 21300000, guid: 4104f4bb025edc846a185e31f3d23ce8, type: 3}
+  - {fileID: 21300000, guid: f209a013cb1b1b846a4d718c1a695670, type: 3}
+  - {fileID: 21300000, guid: e013e8189e72a034d8548008adaa64ce, type: 3}
+  - {fileID: 21300000, guid: 3ae6995c4bdd3794e96d349ef5a26946, type: 3}
+  - {fileID: 21300000, guid: 279013e8c57cca946a423997a798e28b, type: 3}
+  - {fileID: 21300000, guid: 57c4261800e7b994baeffc81b1337eb9, type: 3}
+  - {fileID: 21300000, guid: e6d8ee5fbb5f8964899cdff5f6daa515, type: 3}
+  - {fileID: 21300000, guid: 7d02cf0117ed05546be475503d0a192f, type: 3}
+  - {fileID: 21300000, guid: 8f13898ddceab424996e0cf4d6bcd557, type: 3}
   cardDesc:
   - Ace of Swords description.
   - Two of Swords description.
@@ -1640,6 +1724,48 @@ MonoBehaviour:
   - Knight of Swords description.
   - Queen of Swords description.
   - King of Swords description.
+  - Ace of Cups description.
+  - Two of Cups description.
+  - Three of Cups description.
+  - Four of Cups description.
+  - Five of Cups description.
+  - Six of Cups description.
+  - Seven of Cups description.
+  - Eight of Cups description.
+  - Nine of Cups description.
+  - Ten of Cups description.
+  - Page of Cups description.
+  - Knight of Cups description.
+  - Queen of Cups description.
+  - King of Cups description.
+  - Ace of Pentacles description.
+  - Two of Pentalces description.
+  - Three of Pentacles description.
+  - Four of Pentacles description.
+  - Five of Pentacles description.
+  - Six of Pentacles description.
+  - Seven of Pentacles description.
+  - Eight of Pentacles description.
+  - Nine of Pentacless description.
+  - Ten of Pentacles description.
+  - Page of Pentacles description.
+  - Knight of Pentacles description.
+  - Queen of Pentacles description.
+  - King of Pentacles description.
+  - Ace of Wands description.
+  - Two of Wands description.
+  - Three of Wands description.
+  - Four of Wands description.
+  - Five of Wands description.
+  - Six of Wands description.
+  - Seven of Wands description.
+  - Eight of Wands description.
+  - Nine of Wands description.
+  - Ten of Wands description.
+  - Page of Wands description.
+  - Knight of Wands description.
+  - Queen of Wands description.
+  - King of Wands description.
   cardVector:
   - {x: 0, y: 0, z: 0}
   - {x: 1, y: 1, z: 1}
@@ -1655,6 +1781,48 @@ MonoBehaviour:
   - {x: 11, y: 11, z: 11}
   - {x: 12, y: 12, z: 12}
   - {x: 13, y: 13, z: 13}
+  - {x: 14, y: 14, z: 14}
+  - {x: 15, y: 15, z: 15}
+  - {x: 16, y: 16, z: 16}
+  - {x: 17, y: 17, z: 17}
+  - {x: 18, y: 18, z: 18}
+  - {x: 19, y: 19, z: 19}
+  - {x: 20, y: 20, z: 20}
+  - {x: 21, y: 21, z: 21}
+  - {x: 22, y: 22, z: 22}
+  - {x: 23, y: 23, z: 23}
+  - {x: 24, y: 24, z: 24}
+  - {x: 25, y: 25, z: 25}
+  - {x: 26, y: 26, z: 26}
+  - {x: 27, y: 27, z: 27}
+  - {x: 28, y: 28, z: 28}
+  - {x: 29, y: 29, z: 29}
+  - {x: 30, y: 30, z: 30}
+  - {x: 31, y: 31, z: 31}
+  - {x: 32, y: 32, z: 32}
+  - {x: 33, y: 33, z: 33}
+  - {x: 34, y: 34, z: 34}
+  - {x: 35, y: 35, z: 35}
+  - {x: 36, y: 36, z: 36}
+  - {x: 37, y: 37, z: 37}
+  - {x: 38, y: 38, z: 38}
+  - {x: 39, y: 39, z: 39}
+  - {x: 40, y: 40, z: 40}
+  - {x: 41, y: 41, z: 41}
+  - {x: 42, y: 42, z: 42}
+  - {x: 43, y: 43, z: 43}
+  - {x: 44, y: 44, z: 44}
+  - {x: 45, y: 45, z: 45}
+  - {x: 46, y: 46, z: 46}
+  - {x: 47, y: 47, z: 47}
+  - {x: 48, y: 48, z: 48}
+  - {x: 49, y: 49, z: 49}
+  - {x: 50, y: 50, z: 50}
+  - {x: 51, y: 51, z: 51}
+  - {x: 52, y: 52, z: 52}
+  - {x: 53, y: 53, z: 53}
+  - {x: 54, y: 54, z: 54}
+  - {x: 55, y: 55, z: 55}
 --- !u!1 &2086833084
 GameObject:
   m_ObjectHideFlags: 0
