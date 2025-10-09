@@ -135,7 +135,7 @@ GameObject:
   - component: {fileID: 281434443}
   - component: {fileID: 281434442}
   m_Layer: 5
-  m_Name: Text (TMP)
+  m_Name: '"draw card"'
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -207,8 +207,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 25.6
-  m_fontSizeBase: 25.6
+  m_fontSize: 56.4
+  m_fontSizeBase: 56.4
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 0
@@ -423,7 +423,7 @@ RectTransform:
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 1660198554}
   m_Father: {fileID: 1039798925}
@@ -575,8 +575,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 674513068}
-  - component: {fileID: 674513070}
-  - component: {fileID: 674513069}
   m_Layer: 0
   m_Name: UI - Card Containter
   m_TagString: Untagged
@@ -601,56 +599,10 @@ RectTransform:
   m_Father: {fileID: 2121683972}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0.97, y: 1}
-  m_AnchoredPosition: {x: 0, y: 12.799995}
-  m_SizeDelta: {x: 0, y: -330.4}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 352.19998}
+  m_SizeDelta: {x: -202.60004, y: -748.8}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &674513069
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 674513067}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_UiScaleMode: 0
-  m_ReferencePixelsPerUnit: 100
-  m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
-  m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
-  m_PhysicalUnit: 3
-  m_FallbackScreenDPI: 96
-  m_DefaultSpriteDPI: 96
-  m_DynamicPixelsPerUnit: 1
-  m_PresetInfoIsWorld: 0
---- !u!223 &674513070
-Canvas:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 674513067}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_RenderMode: 2
-  m_Camera: {fileID: 0}
-  m_PlaneDistance: 100
-  m_PixelPerfect: 0
-  m_ReceivesEvents: 1
-  m_OverrideSorting: 0
-  m_OverridePixelPerfect: 0
-  m_SortingBucketNormalizedSize: 0
-  m_VertexColorAlwaysGammaSpace: 0
-  m_AdditionalShaderChannelsFlag: 0
-  m_UpdateRectTransformForStandalone: 0
-  m_SortingLayerID: 0
-  m_SortingOrder: 0
-  m_TargetDisplay: 0
 --- !u!1 &697878290
 GameObject:
   m_ObjectHideFlags: 0
@@ -733,8 +685,8 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1449264111}
   m_HandleRect: {fileID: 1449264110}
   m_Direction: 2
-  m_Value: 1.0000051
-  m_Size: 0.49586767
+  m_Value: 1
+  m_Size: 1
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -806,14 +758,13 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1.3, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1627490681}
+  m_Children: []
   m_Father: {fileID: 2121683972}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -4.8233337}
-  m_SizeDelta: {x: -40, y: -429.44662}
+  m_AnchoredPosition: {x: 0, y: -50.049965}
+  m_SizeDelta: {x: -40, y: -519.9001}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &787436847
 MonoBehaviour:
@@ -835,7 +786,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Ace of Swords
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 311a77c06225f1f4f9717328e3a2983e, type: 2}
   m_sharedMaterial: {fileID: 4289361038923885741, guid: 311a77c06225f1f4f9717328e3a2983e, type: 2}
@@ -862,12 +813,12 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 31.79
+  m_fontSize: 40.9
   m_fontSizeBase: 40.9
   m_fontWeight: 400
   m_enableAutoSizing: 1
   m_fontSizeMin: 18
-  m_fontSizeMax: 31.79
+  m_fontSizeMax: 75
   m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
@@ -944,10 +895,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 674513068}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 1}
-  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 174.9, y: 284.99}
+  m_SizeDelta: {x: 405.3, y: 673.1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &832174950
 MonoBehaviour:
@@ -1015,7 +966,7 @@ RectTransform:
   m_GameObject: {fileID: 1039798924}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1.3, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 609190978}
@@ -1024,8 +975,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -8}
-  m_SizeDelta: {x: -20, y: -63}
+  m_AnchoredPosition: {x: 0, y: -20}
+  m_SizeDelta: {x: -40, y: -40}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &1039798926
 MonoBehaviour:
@@ -1197,16 +1148,16 @@ RectTransform:
   m_GameObject: {fileID: 1627490680}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 0.7692308, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1039798925}
-  m_Father: {fileID: 787436846}
+  m_Father: {fileID: 2121683972}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: 0, y: -3.7053833}
-  m_SizeDelta: {x: 0, y: 215.4}
+  m_AnchoredPosition: {x: 0, y: 400.9}
+  m_SizeDelta: {x: -116, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1627490682
 MonoBehaviour:
@@ -1295,7 +1246,7 @@ GameObject:
   - component: {fileID: 1660198555}
   - component: {fileID: 1660198557}
   m_Layer: 5
-  m_Name: Content
+  m_Name: TMP - CardDesc
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1317,7 +1268,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 10, y: -0.0008087158}
+  m_AnchoredPosition: {x: 10, y: -0.00076293945}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1660198555
@@ -1340,19 +1291,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'This is where I would put the card information if I knew how to link all
-    of those indices together... I suspect something to do with a Vector3 and making
-    sure the description, image, and title indices are all matching in value.
-
-
-    These
-    descriptions can get pretty long so I''m trying to make sure this box is big
-    enough to get into the weeds of what they''re doing in each individual card.
-
-
-    This
-    font kind of reminds me of the font they use at the beginning of Black Sails
-    to introduce the setting. That show is so freaking good.'
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2a9d362bbc6b31642b5a1ea4a9b61f2e, type: 2}
   m_sharedMaterial: {fileID: 5920154448324667351, guid: 2a9d362bbc6b31642b5a1ea4a9b61f2e, type: 2}
@@ -1379,19 +1318,19 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 20.09
+  m_fontSize: 36
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
   m_fontSizeMin: 18
-  m_fontSizeMax: 20.09
+  m_fontSizeMax: 51
   m_fontStyle: 0
   m_HorizontalAlignment: 8
   m_VerticalAlignment: 256
   m_textAlignment: 65535
-  m_characterSpacing: 3.8
-  m_wordSpacing: 9.9
-  m_lineSpacing: 31.41
+  m_characterSpacing: 4.19
+  m_wordSpacing: -9
+  m_lineSpacing: 33.92
   m_lineSpacingMax: 0
   m_paragraphSpacing: 0
   m_charWidthMaxAdj: 5.9
@@ -1415,7 +1354,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 0
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 10.17, z: 20.54, w: 20}
+  m_margin: {x: 15, y: 25, z: 40, w: 78.69031}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -1455,7 +1394,7 @@ GameObject:
   - component: {fileID: 1661499269}
   - component: {fileID: 1661499268}
   m_Layer: 5
-  m_Name: 001Sword
+  m_Name: UI - CardImageDisplay
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1470,14 +1409,14 @@ RectTransform:
   m_GameObject: {fileID: 1661499266}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.16, y: 0.16, z: 0.16}
+  m_LocalScale: {x: 0.38, y: 0.38, z: 0.38}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 674513068}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 1}
-  m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0.000030517578, y: -1.1800079}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: -0.000030517578}
   m_SizeDelta: {x: 960, y: 1662}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1661499268
@@ -1500,7 +1439,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: a1a6a57412ae1c74cb7d17e9e9c8ad9c, type: 3}
+  m_Sprite: {fileID: 0}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1555,8 +1494,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0, y: 37.4}
-  m_SizeDelta: {x: 212, y: 43.3}
+  m_AnchoredPosition: {x: 0, y: 125.9}
+  m_SizeDelta: {x: 361.5, y: 96.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1938957504
 MonoBehaviour:
@@ -1652,8 +1591,70 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e86cf3fc2d22b8a4c8612eba9f6e1e56, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cardTitle: {fileID: 787436847}
-  DrawButton: {fileID: 1938957504}
+  cardTitleDisplay: {fileID: 787436847}
+  drawButton: {fileID: 1938957504}
+  cardImageDisplay: {fileID: 1661499268}
+  cardDescDisplay: {fileID: 1660198555}
+  cardTitle:
+  - Ace of Swords
+  - Two of Swords
+  - Three of Swords
+  - Four of Swords
+  - Five of Swords
+  - Six of Swords
+  - Seven of Swords
+  - Eight of Swords
+  - Nine of Swords
+  - Ten of Swords
+  - Page of Swords
+  - Knight of Swords
+  - Queen of Swords
+  - King of Swords
+  cardImage:
+  - {fileID: 21300000, guid: a1a6a57412ae1c74cb7d17e9e9c8ad9c, type: 3}
+  - {fileID: 21300000, guid: dbbdae31969e00b4baea33464d761558, type: 3}
+  - {fileID: 21300000, guid: 994a4df4f08e7d942baaa24fe0456560, type: 3}
+  - {fileID: 21300000, guid: 2b431b9581d4b8646afe0b92e95a1c37, type: 3}
+  - {fileID: 21300000, guid: 6efd965676ac6b74f8a60dc1931a3f66, type: 3}
+  - {fileID: 21300000, guid: e14a9ce2656806149a00405e5dd6c007, type: 3}
+  - {fileID: 21300000, guid: ca34778f592caa845a2d01eec7d5ddc6, type: 3}
+  - {fileID: 21300000, guid: b3059fc29a1c5454996b460d79a0b0e4, type: 3}
+  - {fileID: 21300000, guid: 9d31b4345a0d2014f9bef5f06cc6f343, type: 3}
+  - {fileID: 21300000, guid: 2ade4e638ad9f2a4e877352ff3bfdb23, type: 3}
+  - {fileID: 21300000, guid: 238375d7125013640b3819640b267eec, type: 3}
+  - {fileID: 21300000, guid: a521b3afeb361474f958b2dca409d813, type: 3}
+  - {fileID: 21300000, guid: 342d23171c7a01e4f91143b177640e2a, type: 3}
+  - {fileID: 21300000, guid: 20163ced156dff740a3021bf37be4b9f, type: 3}
+  cardDesc:
+  - Ace of Swords description.
+  - Two of Swords description.
+  - Three of Swords description.
+  - Four of Swords description.
+  - Five of Swords description.
+  - Six of Swords description.
+  - Seven of Swords description.
+  - Eight of Swords description.
+  - Nine of Swords description.
+  - Ten of Swords description.
+  - Page of Swords description.
+  - Knight of Swords description.
+  - Queen of Swords description.
+  - King of Swords description.
+  cardVector:
+  - {x: 0, y: 0, z: 0}
+  - {x: 1, y: 1, z: 1}
+  - {x: 2, y: 2, z: 2}
+  - {x: 3, y: 3, z: 3}
+  - {x: 4, y: 4, z: 4}
+  - {x: 5, y: 5, z: 5}
+  - {x: 6, y: 6, z: 6}
+  - {x: 7, y: 7, z: 7}
+  - {x: 8, y: 8, z: 8}
+  - {x: 9, y: 9, z: 9}
+  - {x: 10, y: 10, z: 10}
+  - {x: 11, y: 11, z: 11}
+  - {x: 12, y: 12, z: 12}
+  - {x: 13, y: 13, z: 13}
 --- !u!1 &2086833084
 GameObject:
   m_ObjectHideFlags: 0
@@ -1770,7 +1771,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 800, y: 600}
@@ -1817,6 +1818,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 787436846}
+  - {fileID: 1627490681}
   - {fileID: 674513068}
   - {fileID: 1938957503}
   m_Father: {fileID: 0}

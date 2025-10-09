@@ -3,41 +3,45 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using UnityEngine.UIElements;
 
 public class ButtonBehaviour : MonoBehaviour
 {
 
     public TextMeshProUGUI cardTitleDisplay;
-    public Button DrawButton;
+    public UnityEngine.UI.Button drawButton;
+    public UnityEngine.UI.Image cardImageDisplay;
+    public TextMeshProUGUI cardDescDisplay;
 
-    public string[] cardTitle =
-    {
-        "Ace of Swords", "Two of Swords", "Three of Swords", "Four of Swords", "Five of Swords", "Six of Swords", "Seven of Swords", "Eight of Swords", "Nine of Swords", "Ten of Swords", "Page of Swords", "Knight of Swords", "Queen of Swords", "King of Swords",
-        "Ace of Cups", "Two of Cups", "Three of Cups", "Four of Cups", "Five of Cups", "Six of Cups", "Seven of Cups", "Eight of Cups", "Nine of Cups", "Ten of Cups", "Page of Cups", "Knight of Cups", "Queen of Cups","King of Cups",
-        "Ace of Wands", "Two of Wands", "Three of Wands", "Four of Wands", "Five of Wands", "Six of Wands", "Seven of Wands", "Eight of Wands", "Nine of Wands", "Ten of Wands", "Page of Wands", "Knight of Wands", "Queen of Wands", "King of Wands",
-        "Ace of Pentacles", "Two of Pentacles", "Three of Pentacles", "Four of Pentacles", "Five of Pentacles", "Six of Pentacles", "Seven of Pentacles", "Eight of Pentacles", "Nine of Pentacles", "Ten of Pentacles", "Page of Pentacles", "Knight of Pentacles", "Queen of Pentacles", "King of Pentacles"
+    public string[] cardTitle;
+    public Sprite[] cardImage;
+    public string[] cardDesc;
 
-    };
+    public Vector3[] cardVector;
 
     private void Start()
     {
-        DrawButton.onClick.AddListener(DrawOneCard);
 
+        drawButton.onClick.AddListener(DrawOneCard);
     }
 
     public void DrawOneCard()
     {
-        Debug.Log(message: "Draw One Card");
-        int index = Random.Range(0, cardTitle.Length);
-        cardTitleDisplay.text = cardTitle[index];
-
         //choose a Vector3 from cardVector list
+        Debug.Log(message: "Draw One Card");
+        Vector3 fKey = cardVector[Random.Range(0, cardVector.Length)];
+        int iKeyX = (int)fKey.x;
+        int iKeyY = (int)fKey.y;
+        int iKeyZ = (int)fKey.z;
 
         //assign cardTitleDisplay.text to cardTitle[cardVector.x]
+        cardTitleDisplay.text = cardTitle[iKeyX];
 
         //assign cardDescDisplay.text to cardDesc[cardVector.y]
+        cardDescDisplay.text = (cardDesc[iKeyY] + " Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.");
 
         //assign cardImageDisplay to cardImage[cardVector.z]
+        cardImageDisplay.sprite = cardImage[iKeyZ];
 
     }
 
