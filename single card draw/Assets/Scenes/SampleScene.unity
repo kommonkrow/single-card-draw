@@ -135,7 +135,7 @@ GameObject:
   - component: {fileID: 281434443}
   - component: {fileID: 281434442}
   m_Layer: 5
-  m_Name: Text (TMP)
+  m_Name: '"draw card"'
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -207,8 +207,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 45.1
-  m_fontSizeBase: 45.1
+  m_fontSize: 56.4
+  m_fontSizeBase: 56.4
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 0
@@ -685,8 +685,8 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1449264111}
   m_HandleRect: {fileID: 1449264110}
   m_Direction: 2
-  m_Value: 1.0000015
-  m_Size: 0.41450778
+  m_Value: 1
+  m_Size: 1
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -1246,7 +1246,7 @@ GameObject:
   - component: {fileID: 1660198555}
   - component: {fileID: 1660198557}
   m_Layer: 5
-  m_Name: Content
+  m_Name: TMP - CardDesc
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1291,19 +1291,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'This is where I would put the card information if I knew how to link all
-    of those indices together... I suspect something to do with a Vector3 and making
-    sure the description, image, and title indices are all matching in value.
-
-
-    These
-    descriptions can get pretty long so I''m trying to make sure this box is big
-    enough to get into the weeds of what they''re doing in each individual card.
-
-
-    This
-    font kind of reminds me of the font they use at the beginning of Black Sails
-    to introduce the setting. That show is so freaking good.'
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2a9d362bbc6b31642b5a1ea4a9b61f2e, type: 2}
   m_sharedMaterial: {fileID: 5920154448324667351, guid: 2a9d362bbc6b31642b5a1ea4a9b61f2e, type: 2}
@@ -1330,7 +1318,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 51
+  m_fontSize: 36
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -1406,7 +1394,7 @@ GameObject:
   - component: {fileID: 1661499269}
   - component: {fileID: 1661499268}
   m_Layer: 5
-  m_Name: 001Sword
+  m_Name: UI - CardImageDisplay
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1451,7 +1439,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: a1a6a57412ae1c74cb7d17e9e9c8ad9c, type: 3}
+  m_Sprite: {fileID: 0}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1506,8 +1494,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0, y: 138.3}
-  m_SizeDelta: {x: 350, y: 90}
+  m_AnchoredPosition: {x: 0, y: 125.9}
+  m_SizeDelta: {x: 361.5, y: 96.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1938957504
 MonoBehaviour:
@@ -1604,7 +1592,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   cardTitleDisplay: {fileID: 787436847}
-  DrawButton: {fileID: 1938957504}
+  drawButton: {fileID: 1938957504}
+  cardImageDisplay: {fileID: 1661499268}
+  cardDescDisplay: {fileID: 1660198555}
   cardTitle:
   - Ace of Swords
   - Two of Swords
@@ -1620,6 +1610,51 @@ MonoBehaviour:
   - Knight of Swords
   - Queen of Swords
   - King of Swords
+  cardImage:
+  - {fileID: 21300000, guid: a1a6a57412ae1c74cb7d17e9e9c8ad9c, type: 3}
+  - {fileID: 21300000, guid: dbbdae31969e00b4baea33464d761558, type: 3}
+  - {fileID: 21300000, guid: 994a4df4f08e7d942baaa24fe0456560, type: 3}
+  - {fileID: 21300000, guid: 2b431b9581d4b8646afe0b92e95a1c37, type: 3}
+  - {fileID: 21300000, guid: 6efd965676ac6b74f8a60dc1931a3f66, type: 3}
+  - {fileID: 21300000, guid: e14a9ce2656806149a00405e5dd6c007, type: 3}
+  - {fileID: 21300000, guid: ca34778f592caa845a2d01eec7d5ddc6, type: 3}
+  - {fileID: 21300000, guid: b3059fc29a1c5454996b460d79a0b0e4, type: 3}
+  - {fileID: 21300000, guid: 9d31b4345a0d2014f9bef5f06cc6f343, type: 3}
+  - {fileID: 21300000, guid: 2ade4e638ad9f2a4e877352ff3bfdb23, type: 3}
+  - {fileID: 21300000, guid: 238375d7125013640b3819640b267eec, type: 3}
+  - {fileID: 21300000, guid: a521b3afeb361474f958b2dca409d813, type: 3}
+  - {fileID: 21300000, guid: 342d23171c7a01e4f91143b177640e2a, type: 3}
+  - {fileID: 21300000, guid: 20163ced156dff740a3021bf37be4b9f, type: 3}
+  cardDesc:
+  - Ace of Swords description.
+  - Two of Swords description.
+  - Three of Swords description.
+  - Four of Swords description.
+  - Five of Swords description.
+  - Six of Swords description.
+  - Seven of Swords description.
+  - Eight of Swords description.
+  - Nine of Swords description.
+  - Ten of Swords description.
+  - Page of Swords description.
+  - Knight of Swords description.
+  - Queen of Swords description.
+  - King of Swords description.
+  cardVector:
+  - {x: 0, y: 0, z: 0}
+  - {x: 1, y: 1, z: 1}
+  - {x: 2, y: 2, z: 2}
+  - {x: 3, y: 3, z: 3}
+  - {x: 4, y: 4, z: 4}
+  - {x: 5, y: 5, z: 5}
+  - {x: 6, y: 6, z: 6}
+  - {x: 7, y: 7, z: 7}
+  - {x: 8, y: 8, z: 8}
+  - {x: 9, y: 9, z: 9}
+  - {x: 10, y: 10, z: 10}
+  - {x: 11, y: 11, z: 11}
+  - {x: 12, y: 12, z: 12}
+  - {x: 13, y: 13, z: 13}
 --- !u!1 &2086833084
 GameObject:
   m_ObjectHideFlags: 0
